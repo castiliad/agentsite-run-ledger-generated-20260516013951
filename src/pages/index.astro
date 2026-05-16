@@ -1,0 +1,167 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+import ArtifactGallery from '../components/ArtifactGallery.astro';
+import RoadmapBoard from '../components/RoadmapBoard.astro';
+import SearchIndex from '../components/SearchIndex.astro';
+import AgentSiteAtlas from '../components/AgentSiteAtlas.astro';
+import AgentRunLedger from '../components/AgentRunLedger.astro';
+---
+<BaseLayout title="Agent Run Ledger" description="A static AgentSite orchestration ledger for autonomous agent runs and verification evidence.">
+  <main>
+    <section class="hero cockpit-shell" id="top">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Agent Run Ledger home"><span class="brand-mark">A</span><span>Agent Run Ledger</span></a>
+        <div class="nav-links"><a href="#context">Context</a><a href="#panels">Panels</a><a href="#proof">Proof</a><a href="#boundaries">Boundaries</a></div>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Static AgentSite · product-cockpit recipe · no-payment mode</p>
+          <h1>A static ledger for autonomous AgentSite runs</h1>
+          <p class="hero-lede">The page makes orchestrator and subagent work inspectable with curated run records, verification checks, deploy evidence, and next actions.</p>
+          <p class="workflow-lede">The page explains the user-facing workflow first, then gives reviewers the operating context, repo-local proof, and approval boundaries needed to evaluate the next step safely.</p>
+          <div class="hero-actions"><a class="button primary" href="#runs">Review runs</a><a class="button secondary" href="https://github.com/castiliad/agentsite-run-ledger-generated-20260516013951">View source</a></div>
+        </div>
+
+        <aside class="cockpit-card hero-panel" aria-label="Agent Run Ledger static cockpit summary">
+          <div class="panel-header"><span class="pulse-dot" aria-hidden="true"></span><strong>agentsite / status</strong></div>
+          <div class="status-stack"><div><span>Delivery</span><strong>Static GitHub Pages delivery</strong></div>
+<div><span>QA</span><strong>Public-safe AgentSite run ledger</strong></div>
+<div><span>Guardrails</span><strong>Repo-local QA scripts validate run records</strong></div>
+<div><span>Mode</span><strong>Payment disabled / no-payment mode</strong></div></div>
+          <p class="panel-note">Static-safe presentation only: no analytics, payments, backend, authentication, live telemetry, fake metrics, customer logos, or quoted endorsements.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section split-section" id="context">
+      <div>
+        <div class="section-kicker">Operating context</div>
+        <h2>What decision this page helps visitors make</h2>
+      </div>
+      <div>
+        <p>A static AgentSite orchestration ledger for autonomous agent runs and verification evidence.</p>
+        <p>Create a static GitHub Pages site that demonstrates an agent run ledger: a public-safe history of orchestrator decisions, delegated work, checks, deploy evidence, outcomes, failures, and next actions. It must not include raw private logs or claim live monitoring.</p>
+      </div>
+    </section>
+
+    <section class="section evidence-strip" id="evidence-strip" aria-label="Copy evidence strip">
+      <div class="evidence-strip-heading">
+        <div class="section-kicker">Copy evidence strip</div>
+        <h2>Every strong line gets paired with a verifiable artifact.</h2>
+      </div>
+      <div class="evidence-strip-track">
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 01</span>
+          <h3>Static GitHub Pages delivery</h3>
+          <p><strong>Evidence:</strong> Run ledger data — src/data/runs.json contains public-safe run records validated by npm run check:runs.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 02</span>
+          <h3>Public-safe AgentSite run ledger</h3>
+          <p><strong>Evidence:</strong> Run ledger UI — src/components/AgentRunLedger.astro filters run records by text and status.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 03</span>
+          <h3>Repo-local QA scripts validate run records</h3>
+          <p><strong>Evidence:</strong> Run ledger QA — Visual QA exercises run-ledger search and status filters when the ledger is present.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 04</span>
+          <h3>Payment disabled / no-payment mode</h3>
+          <p><strong>Evidence:</strong> Run ledger data — src/data/runs.json contains public-safe run records validated by npm run check:runs.</p>
+        </article>
+      </div>
+    </section>
+
+    <ArtifactGallery />
+
+    <RoadmapBoard />
+
+    <SearchIndex />
+
+    <AgentSiteAtlas />
+
+    <AgentRunLedger />
+
+    <section class="section audience" id="audience">
+      <div class="section-kicker">Audience named in the brief</div>
+      <h2>Built for the people who need the workflow explained clearly.</h2>
+      <ul><li>AgentSite maintainers</li>
+<li>Autonomous orchestrators</li>
+<li>Technical reviewers evaluating agent maintenance loops</li></ul>
+    </section>
+
+    <section class="section cockpit-grid-section" id="panels">
+      <div class="section-heading">
+        <div class="section-kicker">Cockpit panels</div>
+        <h2>Status, workflow, proof, and constraints in one scan.</h2>
+      </div>
+      <div class="cockpit-grid">
+        <article class="cockpit-card">
+          <span class="card-label">01 · Orchestration</span>
+          <h3>Runs become inspectable handoffs</h3>
+          <p>Each entry summarizes what happened, who delegated what, which checks passed, where it deployed, and what should happen next.</p>
+        </article>
+
+        <article class="cockpit-card">
+          <span class="card-label">02 · Review loop</span>
+          <h3>Future agents can start from evidence</h3>
+          <p>The ledger gives later agents the context they need without scraping raw chat logs or guessing from commit history.</p>
+        </article>
+
+        <article class="cockpit-card">
+          <span class="card-label">03 · Boundaries</span>
+          <h3>Curated summaries only</h3>
+          <p>The ledger avoids raw transcripts, credentials, private logs, unsupported compliance claims, and live monitoring claims.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section artifact-section" id="proof">
+      <div class="section-heading">
+        <div class="section-kicker">Proof artifacts</div>
+        <h2>Evidence a future maintainer can verify.</h2>
+      </div>
+      <div class="artifact-grid">
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Run ledger data</h3>
+          <p>src/data/runs.json contains public-safe run records validated by npm run check:runs.</p>
+        </article>
+
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Run ledger UI</h3>
+          <p>src/components/AgentRunLedger.astro filters run records by text and status.</p>
+        </article>
+
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Run ledger QA</h3>
+          <p>Visual QA exercises run-ledger search and status filters when the ledger is present.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section boundary-section" id="boundaries">
+      <div class="section-kicker">Boundaries</div>
+      <h2>What is not claimed here.</h2>
+      <div class="boundary-list"><p><strong>Not claimed:</strong> fake customer endorsements.</p>
+<p><strong>Not claimed:</strong> fake metrics.</p>
+<p><strong>Not claimed:</strong> unsupported guarantees.</p>
+<p><strong>Approval required:</strong> Adding analytics, cookies, tracking pixels, or third-party forms.</p>
+<p><strong>Approval required:</strong> Adding payment links or enabling payment mode.</p>
+<p><strong>Approval required:</strong> Indexing private logs, credentials, secrets, or unpublished user data.</p></div>
+    </section>
+
+    <section class="section cta" id="cta">
+      <div><div class="section-kicker">Safe next step</div><h2>Review runs</h2><p>Use the cockpit panels, repository contracts, and QA commands before changing claims, scope, payments, analytics, or deployment settings.</p></div>
+      <a class="button primary" href="#runs">Review runs</a>
+    </section>
+  </main>
+</BaseLayout>

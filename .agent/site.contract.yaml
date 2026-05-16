@@ -1,0 +1,72 @@
+name: Agent Run Ledger site contract
+version: 0.1.0
+owner_role: AgentSite maintenance agent
+site:
+  type: static_landing_page
+  framework: Astro
+  deploy_target: GitHub Pages
+  repository_visibility: public_allowed
+mission: >
+  A static AgentSite orchestration ledger for autonomous agent runs and verification evidence.
+brief: >
+  Create a static GitHub Pages site that demonstrates an agent run ledger: a public-safe history of orchestrator decisions, delegated work, checks, deploy evidence, outcomes, failures, and next actions. It must not include raw private logs or claim live monitoring.
+audience:
+  - "AgentSite maintainers"
+  - "Autonomous orchestrators"
+  - "Technical reviewers evaluating agent maintenance loops"
+required_sections:
+  - "hero"
+  - "orchestration"
+  - "review-loop"
+  - "ledger-boundaries"
+  - "artifacts"
+  - "roadmap"
+  - "search"
+  - "atlas"
+  - "runs"
+  - "proof"
+  - "next_step_cta"
+recipe_registry:
+  selected_recipes:
+  - "product-cockpit"
+  - "agent-run-ledger"
+  - "artifact-gallery"
+  - "agentsite-atlas"
+  - "search-index"
+  - "roadmap-board"
+  - "copy-evidence-strip"
+  archetype: "product-cockpit"
+  visual_preset: "cockpit-dark"
+  auto_recipe_selection: "not requested; default recipe selection unchanged"
+  note: Recipes are static-safe composition guidance and do not approve live data, analytics, payments, or unsupported claims.
+content_rules:
+  must_include:
+    - static GitHub Pages delivery
+    - repo-local QA
+    - no-payment mode
+  allowed_claims:
+    - "Static GitHub Pages delivery"
+    - "Public-safe AgentSite run ledger"
+    - "Repo-local QA scripts validate run records"
+    - "Payment disabled / no-payment mode"
+  must_not_include:
+    - "fake customer endorsements"
+    - "fake metrics"
+    - "unsupported guarantees"
+    - "analytics or tracking"
+    - "live payment links"
+    - "private logs"
+    - "live monitoring"
+    - "audited compliance"
+approval_required:
+  - "Adding analytics, cookies, tracking pixels, or third-party forms"
+  - "Adding payment links or enabling payment mode"
+  - "Indexing private logs, credentials, secrets, or unpublished user data"
+  - "Adding live GitHub API monitoring, server runtime, authentication, or a database"
+qa:
+  commands:
+    - npm run qa
+    - npm run build
+verification:
+  live_url: https://castiliad.github.io/agentsite-run-ledger-generated-20260516013951/
+  expected_text: Agent Run Ledger

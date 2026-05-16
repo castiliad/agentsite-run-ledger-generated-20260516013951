@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Tighten recipe selection",
+    "status": "now",
+    "priority": "high",
+    "owner": "agent",
+    "tags": [
+      "recipes",
+      "qa"
+    ],
+    "summary": "Keep selector rules deterministic as more section recipes compose together.",
+    "nextStep": "Add a regression config whenever selector behavior changes."
+  },
+  {
+    "title": "Local-first user overrides",
+    "status": "next",
+    "priority": "high",
+    "owner": "agent",
+    "tags": [
+      "local-first",
+      "browser"
+    ],
+    "summary": "Let visitors locally move roadmap cards without implying shared task updates.",
+    "nextStep": "Use localStorage for browser-only status overrides and keep durable changes in JSON."
+  },
+  {
+    "title": "Static intelligence index",
+    "status": "later",
+    "priority": "medium",
+    "owner": "agent",
+    "tags": [
+      "search",
+      "data"
+    ],
+    "summary": "Generate precomputed indexes that make static sites feel more queryable.",
+    "nextStep": "Prototype a JSON index from recipe, artifact, and roadmap metadata."
+  },
+  {
+    "title": "Autonomous maintenance cadence",
+    "status": "blocked",
+    "priority": "medium",
+    "owner": "human",
+    "tags": [
+      "orchestration",
+      "approval"
+    ],
+    "summary": "Define when recurring agents may propose changes without adding notification noise.",
+    "nextStep": "Approve a quiet schedule and escalation boundaries before automation."
+  },
+  {
+    "title": "Run ledger data follow-up",
+    "status": "now",
+    "priority": "high",
+    "owner": "agent",
+    "tags": [
+      "proof",
+      "handoff"
+    ],
+    "summary": "src/data/runs.json contains public-safe run records validated by npm run check:runs.",
+    "nextStep": "Keep this proof item linked to a real repo artifact before strengthening copy."
+  },
+  {
+    "title": "Run ledger UI follow-up",
+    "status": "next",
+    "priority": "medium",
+    "owner": "agent",
+    "tags": [
+      "proof",
+      "handoff"
+    ],
+    "summary": "src/components/AgentRunLedger.astro filters run records by text and status.",
+    "nextStep": "Keep this proof item linked to a real repo artifact before strengthening copy."
+  }
+]
